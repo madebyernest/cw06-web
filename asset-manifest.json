@@ -1,18 +1,18 @@
 {
   "files": {
-    "main.css": "/madebyernest/cw06-web/static/css/main.a94793b3.css",
-    "main.js": "/madebyernest/cw06-web/static/js/main.0b6aa21a.js",
-    "static/media/glyphicons-halflings-regular.svg": "/madebyernest/cw06-web/static/media/glyphicons-halflings-regular.060b2710bdbbe3dfe48b.svg",
-    "static/media/glyphicons-halflings-regular.ttf": "/madebyernest/cw06-web/static/media/glyphicons-halflings-regular.4692b9ec53fd5972caa2.ttf",
-    "static/media/glyphicons-halflings-regular.woff": "/madebyernest/cw06-web/static/media/glyphicons-halflings-regular.82b1212e45a2bc35dd73.woff",
-    "static/media/glyphicons-halflings-regular.eot": "/madebyernest/cw06-web/static/media/glyphicons-halflings-regular.5be1347c682810f199c7.eot",
-    "static/media/glyphicons-halflings-regular.woff2": "/madebyernest/cw06-web/static/media/glyphicons-halflings-regular.be810be3a3e14c682a25.woff2",
-    "index.html": "/madebyernest/cw06-web/index.html",
-    "main.a94793b3.css.map": "/madebyernest/cw06-web/static/css/main.a94793b3.css.map",
-    "main.0b6aa21a.js.map": "/madebyernest/cw06-web/static/js/main.0b6aa21a.js.map"
+    "main.css": "/cw06-web/static/css/main.266103b7.css",
+    "main.js": "/cw06-web/static/js/main.0b6aa21a.js",
+    "static/media/glyphicons-halflings-regular.svg": "/cw06-web/static/media/glyphicons-halflings-regular.060b2710bdbbe3dfe48b.svg",
+    "static/media/glyphicons-halflings-regular.ttf": "/cw06-web/static/media/glyphicons-halflings-regular.4692b9ec53fd5972caa2.ttf",
+    "static/media/glyphicons-halflings-regular.woff": "/cw06-web/static/media/glyphicons-halflings-regular.82b1212e45a2bc35dd73.woff",
+    "static/media/glyphicons-halflings-regular.eot": "/cw06-web/static/media/glyphicons-halflings-regular.5be1347c682810f199c7.eot",
+    "static/media/glyphicons-halflings-regular.woff2": "/cw06-web/static/media/glyphicons-halflings-regular.be810be3a3e14c682a25.woff2",
+    "index.html": "/cw06-web/index.html",
+    "main.266103b7.css.map": "/cw06-web/static/css/main.266103b7.css.map",
+    "main.0b6aa21a.js.map": "/cw06-web/static/js/main.0b6aa21a.js.map"
   },
   "entrypoints": [
-    "static/css/main.a94793b3.css",
+    "static/css/main.266103b7.css",
     "static/js/main.0b6aa21a.js"
   ]
 }
